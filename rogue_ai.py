@@ -1,24 +1,27 @@
-# ============================================================
-# CMP 131 - ROGUE AI EMERGENCY DIAGNOSTIC SYSTEM
-# Team members:
-# ============================================================
+# Rogue AI Shutdown Challenge
+# Diagnostic program that checks the AI system's temperature, power, and security
 
-print("========================================")
-print("     ROGUE AI DIAGNOSTIC SYSTEM")
-print("========================================")
+# Level 1: Temperature check
+temperature = int(input("Enter the system temperature: "))
 
-# LEVEL 1 - TEMPERATURE DIAGNOSTIC
-# Ask for the system temperature and make the required decision.
+if temperature >= 100:
+    print("WARNING SYSTEM OVERHEATING")
+else:
+    print("Temperature Normal")
 
+# Level 2: Power check
+battery = int(input("Enter the battery percentage: "))
 
-# LEVEL 2 - POWER DIAGNOSTIC
-# Ask for the battery percentage and make the required decision.
+if battery < 20:
+    print("LOW POWER")
+else:
+    print("Power Normal")
 
+# Level 3: Security check
+# .lower() converts the input to lowercase so "DANGER" and "danger" both match
+security = input("Enter the security status: ").lower()
 
-# LEVEL 3 - SECURITY DIAGNOSTIC
-# Ask for the security status and make the required decision.
-
-
-print("========================================")
-print("Diagnostic complete.")
-print("========================================")
+if security == "danger":
+    print("SHUTDOWN REQUIRED")
+else:
+    print("System Secure")
